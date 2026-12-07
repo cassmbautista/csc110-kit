@@ -11,6 +11,7 @@ it connects to class. Slides + live demo take **about 5 minutes**, then about 3 
 | 3–4 | **How I built it** | 2–3 real moments from your steering log: what Claude suggested, what you changed, what happened. |
 | 5 | **Connecting it to class** | How your project ties to what we learned. **Think this through yourself:** pick something from your app, name the concept, and explain how it works there and why it matters. |
 | 6 | **What I learned** | One lesson about programming and one about working with AI. |
+| 7 | **Questions?** | A simple slide to stay on while you answer. It separates your talk from the appendix. |
 | A1 | *Appendix:* **My classes** | Claude can generate this. Every class in `src/`, one line each, linked to its file on GitHub. |
 | A2 | *Appendix:* **My data** | Claude can generate this. Key fields, what's saved vs. calculated, and 3–5 real lines of your save file. |
 

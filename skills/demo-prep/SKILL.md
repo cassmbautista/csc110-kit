@@ -32,6 +32,7 @@ copy a real snippet. If the student only asks for the appendix, do just that par
       your app connects to something we learned? How does it work there, and why does it matter?" Ask follow-up
       questions, then put their answer on the slide, fixing grammar only.
    5. **What I learned:** the student's own words. Ask; don't write it for them.
+   6. **Questions?** a simple slide that separates the talk from the appendix.
    - **Appendix (you generate these):**
      - **My classes:** every class in `src/`, one line each, linked to its file on GitHub
        (`git remote get-url origin`, then `<repo>/blob/main/src/<File>.java`).
